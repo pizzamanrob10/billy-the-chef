@@ -80,7 +80,9 @@ export default function Dashboard() {
             <p>
               Ask Billy your cooking questions!
             </p>
-            <button disabled>Coming Soon</button>
+       <Link to="/ask-billy" className="school-start-link">
+  🤖 Chat with Billy
+</Link>
           </div>
 
         </section>

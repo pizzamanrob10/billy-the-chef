@@ -1,17 +1,8 @@
 
-import { useState } from "react";
-import { Link } from "react-router-dom";
+import { Link, useNavigate } from "react-router-dom";
 
 export default function Home() {
-  const [message, setMessage] = useState("");
-
-  function handleSignup(event) {
-    event.preventDefault();
-
-    setMessage(
-      "Looking delicious! 👨‍🍳 Real account creation is coming soon."
-    );
-  }
+  const navigate = useNavigate();
 
   return (
     <div className="site-shell" id="top">
@@ -35,6 +26,7 @@ export default function Home() {
         </Link>
 
         <nav className="header-links">
+
           <Link to="/" className="nav-button home-button">
             🏠 Home
           </Link>
@@ -44,13 +36,13 @@ export default function Home() {
           </a>
 
           <Link
-            to="/login"
+            to="/dashboard"
             className="nav-button login-nav-button"
           >
-            🔐 Log In
+            🍳 Dashboard
           </Link>
-        </nav>
 
+        </nav>
       </header>
 
       {/* MOVING BANNER */}
@@ -58,19 +50,19 @@ export default function Home() {
         <div className="moving-banner-track">
 
           <span className="banner-text">
-            🍳 WANT TO COOK? SIGN UP TODAY! 👨‍🍳
+            🍳 READY TO COOK? START TODAY! 👨‍🍳
             LEARN TO COOK WITH BILLY! 🍕
           </span>
 
           <span className="banner-text" aria-hidden="true">
-            🍳 WANT TO COOK? SIGN UP TODAY! 👨‍🍳
+            🍳 READY TO COOK? START TODAY! 👨‍🍳
             LEARN TO COOK WITH BILLY! 🍕
           </span>
 
         </div>
       </div>
 
-      {/* SIGN-UP SECTION */}
+      {/* WELCOME SECTION */}
       <main className="signup-page">
 
         <div className="signup-decor decor-one">🥕</div>
@@ -81,88 +73,48 @@ export default function Home() {
 
           <div className="signup-chef-icon">👨‍🍳</div>
 
-          <h1>Join Billy's Kitchen!</h1>
+          <h1>Welcome to Billy's Kitchen!</h1>
 
           <p className="signup-subtitle">
-            Your cooking adventure starts here.
-            Create your chef profile!
+            Your delicious cooking adventure starts here!
+            Learn, cook, and have fun with Billy!
           </p>
 
-          <form
-            className="signup-form"
-            onSubmit={handleSignup}
-          >
+          <div style={{ fontSize: "45px", margin: "25px 0" }}>
+            🍕 🥞 🍪 🧁
+          </div>
 
-            <label htmlFor="chef-name">
-              🧑‍🍳 Your Chef Name
-            </label>
-
-            <input
-              id="chef-name"
-              type="text"
-              placeholder="e.g. SuperChef123"
-              autoComplete="username"
-              required
-            />
-
-            <label htmlFor="parent-email">
-              ✉️ Parent or Guardian Email
-            </label>
-
-            <input
-              id="parent-email"
-              type="email"
-              placeholder="parent@example.com"
-              autoComplete="email"
-              required
-            />
-
-            <label htmlFor="chef-password">
-              🔒 Create a Password
-            </label>
-
-            <input
-              id="chef-password"
-              type="password"
-              placeholder="Create your password"
-              autoComplete="new-password"
-              minLength={8}
-              required
-            />
+          <div className="signup-form">
 
             <button
-              type="submit"
+              type="button"
               className="signup-submit"
+              onClick={() => navigate("/dashboard")}
             >
               🚀 Start Cooking!
             </button>
 
-          </form>
+          </div>
 
-          {message && (
-            <p className="signup-message" role="status">
-              {message}
-            </p>
-          )}
-
-          <p className="signup-login">
-            Already a chef?{" "}
-            <Link to="/login">Log in here!</Link>
+          <p className="signup-note">
+            ✨ No account needed. Just start cooking!
           </p>
 
           <p className="signup-note">
-            🛡️ A parent or guardian will need to
-            help set up your account.
+            🛡️ Always ask a grown-up for help in the kitchen.
           </p>
 
         </section>
 
         <section className="signup-about" id="about">
+
           <h2>🍕 What's cooking?</h2>
+
           <p>
             Discover fun recipes, learn kitchen skills,
             and earn cooking achievements with Billy!
           </p>
+
         </section>
 
       </main>
