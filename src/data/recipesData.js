@@ -9,10 +9,10 @@
 
 // Creates a food-specific image URL based on the recipe name.
 
-function getRecipeImage(id) {
-  return `/images/${id}.jpg`;
-}
 
+function getRecipeImage(id) {
+  return `${import.meta.env.BASE_URL}images/${id}.jpg`;
+}
 
 
 

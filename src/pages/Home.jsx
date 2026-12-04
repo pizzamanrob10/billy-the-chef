@@ -31,10 +31,18 @@ export default function Home() {
             🏠 Home
           </Link>
 
-          <a href="#about" className="nav-button about-button">
-            📖 About
-          </a>
-
+         <a
+  href="#about"
+  className="nav-button about-button"
+  onClick={(event) => {
+    event.preventDefault();
+    document.getElementById("about")?.scrollIntoView({
+      behavior: "smooth"
+    });
+  }}
+>
+  📖 About
+</a>
           <Link
             to="/dashboard"
             className="nav-button login-nav-button"

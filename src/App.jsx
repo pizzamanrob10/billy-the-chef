@@ -1,6 +1,6 @@
 
 import {
-  BrowserRouter,
+  HashRouter,
   Routes,
   Route,
   Navigate
@@ -18,48 +18,19 @@ import "./App.css";
 
 function App() {
   return (
-    <BrowserRouter>
+    <HashRouter>
       <Routes>
-
         <Route path="/" element={<Home />} />
-
-        <Route
-          path="/dashboard"
-          element={<Dashboard />}
-        />
-
-        <Route
-          path="/cooking-school"
-          element={<CookingSchool />}
-        />
-
-        <Route
-          path="/recipes"
-          element={<RecipeFinder />}
-        />
-
-        <Route
-          path="/recipes/:recipeId"
-          element={<RecipeDetail />}
-        />
-
-        <Route
-          path="/achievements"
-          element={<Achievements />}
-        />
-
-        <Route
-          path="/login"
-          element={<Navigate to="/dashboard" replace />}
-        />
-
-        <Route
-          path="/signup"
-          element={<Navigate to="/" replace />}
-        />
-<Route path="/ask-billy" element={<AskBilly />} />
+        <Route path="/dashboard" element={<Dashboard />} />
+        <Route path="/cooking-school" element={<CookingSchool />} />
+        <Route path="/recipes" element={<RecipeFinder />} />
+        <Route path="/recipes/:recipeId" element={<RecipeDetail />} />
+        <Route path="/achievements" element={<Achievements />} />
+        <Route path="/ask-billy" element={<AskBilly />} />
+        <Route path="/login" element={<Navigate to="/dashboard" replace />} />
+        <Route path="/signup" element={<Navigate to="/" replace />} />
       </Routes>
-    </BrowserRouter>
+    </HashRouter>
   );
 }
 
