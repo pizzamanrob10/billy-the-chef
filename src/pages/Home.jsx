@@ -203,8 +203,13 @@ export default function Home() {
           </h2>
 
           <p>
-            More exciting features are coming
-            next weekend!
+            Coming soon!
+          🎬 Cooking Videos
+            🎮 Cooking Quiz
+            📅 Meal Planner
+            🛒 Shopping List
+            ⭐ Recipe of the Day
+            🌙 Dark Mode
           </p>
 
         </section>
