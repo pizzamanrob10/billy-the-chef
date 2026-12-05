@@ -2742,3 +2742,50 @@
     padding: 10px;
   }
 }
+
+/* UPDATE ANNOUNCEMENT BANNER */
+
+.update-banner {
+  background: linear-gradient(
+    90deg,
+    #0057ff,
+    #7938e8,
+    #0057ff
+  );
+
+  background-size: 200% 200%;
+  color: white;
+  text-align: center;
+  padding: 20px 15px;
+  animation: updateGlow 5s ease infinite;
+}
+
+.update-banner h2 {
+  margin: 0;
+  font-size: clamp(22px, 5vw, 30px);
+  font-weight: 900;
+  color: white;
+}
+
+.update-banner p {
+  margin: 8px 0 0;
+  color: #ffdf59;
+  font-size: clamp(15px, 4vw, 19px);
+  font-weight: bold;
+}
+
+@keyframes updateGlow {
+  0%, 100% {
+    background-position: 0% 50%;
+  }
+
+  50% {
+    background-position: 100% 50%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .update-banner {
+    animation: none;
+  }
+}
