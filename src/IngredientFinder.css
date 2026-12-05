@@ -1,0 +1,150 @@
+
+.ingredient-page {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #e8f9de, #d5f4e8);
+  font-family: Arial, sans-serif;
+  color: #243c2a;
+}
+
+.ingredient-header {
+  background: white;
+  padding: 18px 30px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.ingredient-header h2 {
+  color: #268c48;
+  margin: 0;
+}
+
+.ingredient-header a {
+  background: #e4f7dc;
+  color: #23743b;
+  padding: 12px 20px;
+  border-radius: 14px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.ingredient-main {
+  max-width: 1100px;
+  margin: auto;
+  padding: 25px;
+}
+
+.ingredient-welcome {
+  text-align: center;
+  padding: 25px 10px;
+}
+
+.ingredient-welcome h1 {
+  color: #237c3b;
+  font-size: clamp(30px, 5vw, 45px);
+}
+
+.ingredient-selector {
+  background: white;
+  padding: 25px;
+  border-radius: 25px;
+  box-shadow: 0 8px 25px #00000010;
+}
+
+.ingredient-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.ingredient-button {
+  padding: 12px 18px;
+  border: 2px solid #b7dfaa;
+  border-radius: 15px;
+  background: #f4fff0;
+  color: #28653b;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.ingredient-button:hover {
+  background: #d9f2cc;
+}
+
+.ingredient-button.selected {
+  background: #27964e;
+  border-color: #27964e;
+  color: white;
+}
+
+.ingredient-clear {
+  background: #fff0da;
+  border: none;
+  color: #a85712;
+  border-radius: 12px;
+  padding: 12px 20px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.ingredient-results {
+  margin-top: 35px;
+}
+
+.ingredient-grid {
+  display: grid;
+  grid-template-columns:
+    repeat(auto-fit, minmax(min(250px, 100%), 1fr));
+  gap: 22px;
+}
+
+.ingredient-recipe-card {
+  background: white;
+  border-radius: 22px;
+  overflow: hidden;
+  box-shadow: 0 8px 22px #00000012;
+}
+
+.ingredient-recipe-card img {
+  width: 100%;
+  height: 190px;
+  object-fit: cover;
+}
+
+.ingredient-card-content {
+  padding: 20px;
+}
+
+.ingredient-match {
+  color: #23743b;
+  font-weight: bold;
+  background: #e7f8e2;
+  padding: 10px;
+  border-radius: 10px;
+}
+
+.ingredient-view {
+  display: block;
+  text-align: center;
+  background: #27964e;
+  color: white;
+  padding: 14px;
+  border-radius: 13px;
+  text-decoration: none;
+  font-weight: bold;
+  margin-top: 15px;
+}
+
+.ingredient-view:hover {
+  background: #207b40;
+}
+
+.ingredient-safety {
+  text-align: center;
+  color: #47654c;
+  padding: 25px 10px;
+}

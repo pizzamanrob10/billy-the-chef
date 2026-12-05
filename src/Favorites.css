@@ -1,0 +1,134 @@
+
+.favorites-page {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #fff0f5, #ffd9e7);
+  color: #613249;
+  font-family: Arial, sans-serif;
+}
+
+.favorites-header {
+  background: white;
+  padding: 18px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.favorites-header h2 {
+  color: #dc477b;
+  margin: 0;
+}
+
+.favorites-header a {
+  background: #ffe5ef;
+  color: #b52e60;
+  padding: 12px 20px;
+  border-radius: 14px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.favorites-main {
+  max-width: 1100px;
+  margin: auto;
+  padding: 30px 20px;
+  text-align: center;
+}
+
+.favorites-main h1 {
+  color: #ce3b70;
+  font-size: clamp(30px, 5vw, 45px);
+}
+
+.favorites-count {
+  display: inline-block;
+  background: white;
+  color: #ce3b70;
+  padding: 12px 25px;
+  border-radius: 30px;
+  font-weight: bold;
+  margin: 15px 0 30px;
+}
+
+.favorites-grid {
+  display: grid;
+  grid-template-columns:
+    repeat(auto-fit, minmax(min(260px, 100%), 1fr));
+  gap: 25px;
+}
+
+.favorites-card {
+  background: white;
+  border-radius: 24px;
+  overflow: hidden;
+  box-shadow: 0 8px 25px #00000012;
+}
+
+.favorites-card img {
+  width: 100%;
+  height: 210px;
+  object-fit: cover;
+}
+
+.favorites-content {
+  padding: 20px;
+}
+
+.favorites-content h2 {
+  color: #b93265;
+  font-size: 23px;
+}
+
+.favorites-link {
+  display: block;
+  background: #d83f77;
+  color: white;
+  padding: 14px 20px;
+  border-radius: 13px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.favorite-toggle {
+  display: block;
+  width: 100%;
+  margin-top: 12px;
+  padding: 12px;
+  background: #fff0f5;
+  color: #c5366c;
+  border: 2px solid #f4b6cd;
+  border-radius: 13px;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.favorite-toggle.saved {
+  background: #d83f77;
+  border-color: #d83f77;
+  color: white;
+}
+
+.favorite-toggle:hover,
+.favorites-link:hover {
+  filter: brightness(0.95);
+}
+
+.favorites-empty {
+  background: white;
+  border-radius: 25px;
+  padding: 35px;
+  max-width: 500px;
+  margin: auto;
+}
+
+.favorites-big-heart {
+  font-size: 75px;
+}
+
+.favorites-note {
+  margin-top: 30px;
+  color: #87516a;
+}
