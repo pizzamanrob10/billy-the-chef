@@ -10,12 +10,10 @@ export default function Home() {
       {/* UPDATE ANNOUNCEMENT */}
       <div className="update-banner">
 
-        <h2>
-          🎉 UPDATE 2.0 IS LIVE!
-        </h2>
+        <h2>🎉 UPDATE 2.0 IS LIVE!</h2>
 
         <p>
-          🚀 Update 3.0 is coming 12/12/26
+          🚀 Update 3.0 is coming next weekend!
         </p>
 
       </div>
@@ -31,19 +29,13 @@ export default function Home() {
 
           <div className="brand-logo">
 
-            <span className="logo-icon">
-              👨‍🍳
-            </span>
+            <span className="logo-icon">👨‍🍳</span>
 
             <div className="logo-text">
 
-              <span className="logo-billy">
-                Billy
-              </span>
+              <span className="logo-billy">Billy</span>
 
-              <span className="logo-chef">
-                THE CHEF
-              </span>
+              <span className="logo-chef">THE CHEF</span>
 
             </div>
 
@@ -108,7 +100,7 @@ export default function Home() {
 
       </div>
 
-      {/* WELCOME SECTION */}
+      {/* MAIN PAGE */}
       <main className="signup-page">
 
         <div className="signup-decor decor-one">
@@ -123,15 +115,14 @@ export default function Home() {
           🥦
         </div>
 
+        {/* WELCOME CARD */}
         <section className="signup-card">
 
           <div className="signup-chef-icon">
             👨‍🍳
           </div>
 
-          <h1>
-            Welcome to Billy's Kitchen!
-          </h1>
+          <h1>Welcome to Billy's Kitchen!</h1>
 
           <p className="signup-subtitle">
             Your delicious cooking adventure starts here!
@@ -176,42 +167,120 @@ export default function Home() {
           <h2>🍕 What's cooking?</h2>
 
           <p>
-            Discover fun recipes, learn kitchen skills,
-            and earn cooking achievements with Billy!
+            Discover 66 delicious recipes, learn kitchen
+            skills, and earn cooking achievements
+            with Billy!
           </p>
 
-          <h2>🎉 What's new in Update 2.0?</h2>
+        </section>
+
+        {/* UPDATE 2.0 FEATURES */}
+        <section className="release-card release-live">
+
+          <span className="release-label live-label">
+            ✅ AVAILABLE NOW
+          </span>
+
+          <h2>🎉 What's New in Update 2.0?</h2>
 
           <p>
-            🥕 Ingredient Finder
+            Four exciting new features are here!
           </p>
 
-          <p>
-            ⏱️ Cooking Timer
+          <div className="release-grid">
+
+            <Link
+              to="/ingredient-finder"
+              className="release-feature"
+            >
+              <span>🥕</span>
+              <strong>Ingredient Finder</strong>
+            </Link>
+
+            <Link
+              to="/cooking-timer"
+              className="release-feature"
+            >
+              <span>⏱️</span>
+              <strong>Cooking Timer</strong>
+            </Link>
+
+            <Link
+              to="/favorites"
+              className="release-feature"
+            >
+              <span>❤️</span>
+              <strong>Favorite Recipes</strong>
+            </Link>
+
+            <Link
+              to="/ask-billy"
+              className="release-feature"
+            >
+              <span>🤖</span>
+              <strong>Ask Billy 2.0</strong>
+            </Link>
+
+          </div>
+
+        </section>
+
+        {/* UPDATE 3.0 COMING SOON */}
+        <section className="release-card release-upcoming">
+
+          <span className="release-label upcoming-label">
+            🚀 COMING SOON
+          </span>
+
+          <h2>Update 3.0</h2>
+
+          <p className="release-description">
+            Get ready for our next exciting update!
           </p>
 
-          <p>
-            ❤️ Favorite Recipes
-          </p>
+          <div className="release-grid">
 
-          <p>
-            🤖 Ask Billy 2.0
-          </p>
+            <div className="release-feature">
+              <span>🎬</span>
+              <strong>Cooking Videos</strong>
+            </div>
 
-          <h2>
-            🚀 Update 3.0 Coming Soon!
-          </h2>
+            <div className="release-feature">
+              <span>🎮</span>
+              <strong>Cooking Quiz</strong>
+            </div>
 
-          <p>
-            Coming soon!!!!
-          🎬 Cooking Videos
-            🎮 Cooking Quiz
-            📅 Meal Planner
-            🛒 Shopping List
-            ⭐ Recipe of the Day
-            🌙 Dark Mode
-            :)
-          </p>
+            <div className="release-feature">
+              <span>📅</span>
+              <strong>Meal Planner</strong>
+            </div>
+
+            <div className="release-feature">
+              <span>🛒</span>
+              <strong>Shopping List</strong>
+            </div>
+
+            <div className="release-feature">
+              <span>⭐</span>
+              <strong>Recipe of the Day</strong>
+            </div>
+
+            <div className="release-feature">
+              <span>🌙</span>
+              <strong>Dark Mode</strong>
+            </div>
+
+          </div>
+
+          <div className="release-date">
+
+            <h3>📅 Coming Next Weekend!</h3>
+
+            <p>December 12–13, 2026</p>
+
+            <p>Stay tuned, chefs! 😊</p>
+
+          </div>
 
         </section>
 
