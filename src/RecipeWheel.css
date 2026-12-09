@@ -1,0 +1,312 @@
+
+.rw-page {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #fff0d5, #eee5ff);
+  color: #49316b;
+  font-family: Arial, sans-serif;
+}
+
+.rw-header {
+  background: white;
+  padding: 20px 30px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.rw-header a {
+  color: #7938e8;
+  background: #eee5ff;
+  padding: 12px 18px;
+  border-radius: 12px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.rw-header .rw-brand {
+  background: transparent;
+  font-size: 24px;
+  padding: 0;
+}
+
+.rw-main {
+  max-width: 850px;
+  margin: auto;
+  padding: 30px 20px;
+}
+
+.rw-welcome {
+  text-align: center;
+  padding: 25px 10px;
+}
+
+.rw-welcome h1 {
+  color: #7938e8;
+  font-size: clamp(30px, 6vw, 48px);
+}
+
+.rw-welcome p {
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+.rw-new {
+  background: #7938e8;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 30px;
+  display: inline-block;
+  font-weight: bold;
+}
+
+/* WHEEL */
+
+.rw-game-card {
+  background: white;
+  border-radius: 25px;
+  padding: 30px;
+  box-shadow: 0 10px 25px #00000015;
+  text-align: center;
+}
+
+.rw-wheel-container {
+  width: min(100%, 380px);
+  position: relative;
+  margin: 25px auto;
+}
+
+.rw-wheel {
+  width: 100%;
+  aspect-ratio: 1;
+  position: relative;
+  box-sizing: border-box;
+  border: 8px solid #49316b;
+  border-radius: 50%;
+  box-shadow: 0 8px 25px #00000030;
+  transition: transform 4s cubic-bezier(
+    0.15, 0.75, 0.15, 1
+  );
+}
+
+.rw-pointer {
+  position: absolute;
+  z-index: 2;
+  top: -15px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 0;
+  height: 0;
+  border-left: 18px solid transparent;
+  border-right: 18px solid transparent;
+  border-top: 45px solid #35234e;
+}
+
+.rw-wheel-number {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  color: white;
+  font-size: clamp(20px, 5vw, 32px);
+  font-weight: bold;
+  text-shadow: 1px 2px 4px #00000080;
+}
+
+.rw-wheel-center {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 21%;
+  aspect-ratio: 1;
+  background: white;
+  border: 5px solid #49316b;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  font-size: clamp(24px, 6vw, 40px);
+}
+
+/* BUTTONS */
+
+.rw-actions {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 25px 0;
+}
+
+.rw-spin {
+  background: linear-gradient(135deg, #7938e8, #bc258d);
+  color: white;
+  border: none;
+  border-radius: 18px;
+  padding: 18px 28px;
+  font-size: 20px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.rw-shuffle {
+  background: #eee5ff;
+  color: #7138c7;
+  border: 2px solid #c7a8f5;
+  border-radius: 15px;
+  padding: 15px 22px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.rw-spin:disabled,
+.rw-shuffle:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.rw-status {
+  font-size: 18px;
+  font-weight: bold;
+}
+
+/* RECIPE LIST */
+
+.rw-recipe-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  text-align: left;
+}
+
+.rw-recipe-item {
+  background: #f8f3ff;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 15px;
+  border-radius: 14px;
+  font-weight: bold;
+}
+
+.rw-number {
+  color: white;
+  width: 32px;
+  height: 32px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+}
+
+/* WINNING RECIPE */
+
+.rw-winner {
+  background: #fff6d6;
+  border: 3px solid #f2bd42;
+  border-radius: 25px;
+  padding: 30px;
+  text-align: center;
+  margin-top: 30px;
+  animation: rwAppear 0.5s ease;
+}
+
+.rw-winner img {
+  width: 100%;
+  max-width: 350px;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 20px;
+}
+
+.rw-view-recipe {
+  display: block;
+  max-width: 300px;
+  background: #15803d;
+  color: white;
+  border-radius: 14px;
+  text-decoration: none;
+  padding: 16px 22px;
+  font-weight: bold;
+  margin: 20px auto 12px;
+}
+
+@keyframes rwAppear {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* SAFETY */
+
+.rw-safety {
+  background: white;
+  border-radius: 20px;
+  padding: 25px;
+  margin-top: 30px;
+  text-align: center;
+  line-height: 1.6;
+}
+
+.rw-footer {
+  background: white;
+  padding: 20px;
+  text-align: center;
+  color: #7938e8;
+}
+
+/* DARK MODE */
+
+html[data-billy-theme="dark"] .rw-page {
+  background: #111827;
+  color: white;
+}
+
+html[data-billy-theme="dark"] .rw-game-card,
+html[data-billy-theme="dark"] .rw-winner,
+html[data-billy-theme="dark"] .rw-safety,
+html[data-billy-theme="dark"] .rw-header,
+html[data-billy-theme="dark"] .rw-footer {
+  background: #1e293b;
+  color: white;
+}
+
+html[data-billy-theme="dark"] .rw-recipe-item {
+  background: #334155;
+  color: white;
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+  .rw-main {
+    padding: 15px;
+  }
+
+  .rw-game-card {
+    padding: 20px;
+  }
+
+  .rw-recipe-list {
+    grid-template-columns: 1fr;
+  }
+
+  .rw-header {
+    padding: 15px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .rw-wheel {
+    transition: none !important;
+  }
+
+  .rw-winner {
+    animation: none;
+  }
+}

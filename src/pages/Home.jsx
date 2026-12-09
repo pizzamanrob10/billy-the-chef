@@ -1,42 +1,35 @@
 
 import { Link, useNavigate } from "react-router-dom";
+import "../App.css";
 
 export default function Home() {
+
   const navigate = useNavigate();
 
   return (
     <div className="site-shell" id="top">
 
       {/* UPDATE ANNOUNCEMENT */}
+
       <div className="update-banner">
-
-        <h2>🎉 UPDATE 2.0 IS LIVE!</h2>
-
-        <p>
-          🚀 Update 3.0 is coming next weekend!
-        </p>
-
+        <h2>🎉 UPDATE 2.1 IS HERE!</h2>
+        <p>🎡 Try our brand-new Recipe Wheel!</p>
+        <p>🚀 Update 3.0 is coming this weekend!</p>
       </div>
 
-      {/* HEADER */}
+      {/* WEBSITE HEADER */}
+
       <header className="site-header">
 
-        <Link
-          to="/"
-          className="brand"
-          aria-label="Billy the Chef homepage"
-        >
+        <Link to="/" className="brand">
 
           <div className="brand-logo">
 
             <span className="logo-icon">👨‍🍳</span>
 
             <div className="logo-text">
-
               <span className="logo-billy">Billy</span>
-
               <span className="logo-chef">THE CHEF</span>
-
             </div>
 
           </div>
@@ -79,43 +72,36 @@ export default function Home() {
       </header>
 
       {/* MOVING BANNER */}
+
       <div className="moving-banner">
 
         <div className="moving-banner-track">
 
           <span className="banner-text">
-            🍳 READY TO COOK? START TODAY! 👨‍🍳
-            LEARN TO COOK WITH BILLY! 🍕
+            🎉 UPDATE 2.1 IS HERE! 🎡 SPIN THE
+            RECIPE WHEEL! 🍕 START COOKING TODAY!
           </span>
 
           <span
             className="banner-text"
             aria-hidden="true"
           >
-            🍳 READY TO COOK? START TODAY! 👨‍🍳
-            LEARN TO COOK WITH BILLY! 🍕
+            🎉 UPDATE 2.1 IS HERE! 🎡 SPIN THE
+            RECIPE WHEEL! 🍕 START COOKING TODAY!
           </span>
 
         </div>
 
       </div>
 
-      {/* MAIN PAGE */}
+      {/* MAIN HOMEPAGE */}
+
       <main className="signup-page">
 
-        <div className="signup-decor decor-one">
-          🥕
-        </div>
+        <div className="signup-decor decor-one">🥕</div>
+        <div className="signup-decor decor-two">🍓</div>
+        <div className="signup-decor decor-three">🥦</div>
 
-        <div className="signup-decor decor-two">
-          🍓
-        </div>
-
-        <div className="signup-decor decor-three">
-          🥦
-        </div>
-
-        {/* WELCOME CARD */}
         <section className="signup-card">
 
           <div className="signup-chef-icon">
@@ -125,8 +111,8 @@ export default function Home() {
           <h1>Welcome to Billy's Kitchen!</h1>
 
           <p className="signup-subtitle">
-            Your delicious cooking adventure starts here!
-            Learn, cook, and have fun with Billy!
+            Your delicious cooking adventure starts
+            here! Learn, cook and have fun with Billy!
           </p>
 
           <div
@@ -161,137 +147,311 @@ export default function Home() {
 
         </section>
 
-        {/* ABOUT SECTION */}
-        <section className="signup-about" id="about">
+        {/* ABOUT */}
 
-          <h2>🍕 What's cooking?</h2>
+        <section
+          className="signup-about"
+          id="about"
+        >
+
+          <h2>🍕 What's Cooking?</h2>
 
           <p>
-            Discover 66 delicious recipes, learn kitchen
-            skills, and earn cooking achievements
-            with Billy!
+            Discover delicious recipes, learn kitchen
+            skills, earn achievements and have fun
+            with Billy the Chef!
           </p>
 
         </section>
 
-        {/* UPDATE 2.0 FEATURES */}
-        <section className="release-card release-live">
+        {/* UPDATE 2.1 */}
 
-          <span className="release-label live-label">
-            ✅ AVAILABLE NOW
+        <section
+          className="release-card release-live"
+          style={{
+            background: "linear-gradient(135deg, #eee0ff, #ffe1f1)",
+            borderRadius: "25px",
+            padding: "30px",
+            margin: "25px auto",
+            width: "min(750px, 100%)",
+            boxSizing: "border-box",
+            textAlign: "center",
+            color: "#57309b"
+          }}
+        >
+
+          <span
+            style={{
+              display: "inline-block",
+              background: "#7938e8",
+              color: "white",
+              padding: "10px 20px",
+              borderRadius: "30px",
+              fontWeight: "bold"
+            }}
+          >
+            ✨ AVAILABLE NOW
           </span>
 
-          <h2>🎉 What's New in Update 2.0?</h2>
+          <h2>🎉 Update 2.1 — Surprise Update!</h2>
+
+          <p>Released December 8, 2026</p>
+
+          <div style={{ fontSize: "100px" }}>
+            🎡
+          </div>
+
+          <h2>Billy's Recipe Wheel</h2>
 
           <p>
-            Four exciting new features are here!
+            Can't decide what to cook? Spin our
+            brand-new Recipe Wheel and discover
+            a delicious surprise!
           </p>
 
-          <div className="release-grid">
+          <Link
+            to="/recipe-wheel"
+            style={{
+              display: "inline-block",
+              background: "#7938e8",
+              color: "white",
+              padding: "17px 30px",
+              borderRadius: "15px",
+              textDecoration: "none",
+              fontWeight: "bold",
+              marginTop: "15px"
+            }}
+          >
+            🎡 SPIN THE WHEEL!
+          </Link>
 
-            <Link
-              to="/ingredient-finder"
-              className="release-feature"
-            >
-              <span>🥕</span>
-              <strong>Ingredient Finder</strong>
-            </Link>
+        </section>
 
-            <Link
-              to="/cooking-timer"
-              className="release-feature"
-            >
-              <span>⏱️</span>
-              <strong>Cooking Timer</strong>
-            </Link>
+        {/* UPDATE 2.0 FEATURES */}
 
-            <Link
-              to="/favorites"
-              className="release-feature"
-            >
-              <span>❤️</span>
-              <strong>Favorite Recipes</strong>
-            </Link>
+        <section
+          className="release-card release-live"
+          style={{
+            background: "#e4f8dc",
+            borderRadius: "25px",
+            padding: "30px",
+            margin: "25px auto",
+            width: "min(750px, 100%)",
+            boxSizing: "border-box",
+            textAlign: "center"
+          }}
+        >
 
-            <Link
-              to="/ask-billy"
-              className="release-feature"
-            >
-              <span>🤖</span>
-              <strong>Ask Billy 2.0</strong>
-            </Link>
+          <h2>⭐ Explore Update 2.0</h2>
+
+          <p>Enjoy these existing cooking features!</p>
+
+          <div
+            style={{
+              display: "grid",
+              gridTemplateColumns:
+                "repeat(auto-fit, minmax(min(150px, 100%), 1fr))",
+              gap: "15px"
+            }}
+          >
+
+            {[
+              {
+                emoji: "🥕",
+                name: "Ingredient Finder",
+                path: "/ingredient-finder"
+              },
+              {
+                emoji: "⏱️",
+                name: "Cooking Timer",
+                path: "/cooking-timer"
+              },
+              {
+                emoji: "❤️",
+                name: "Favorite Recipes",
+                path: "/favorites"
+              },
+              {
+                emoji: "🤖",
+                name: "Ask Billy 2.0",
+                path: "/ask-billy"
+              }
+            ].map(feature => (
+
+              <Link
+                key={feature.path}
+                to={feature.path}
+                style={{
+                  background: "white",
+                  borderRadius: "18px",
+                  padding: "20px",
+                  color: "#49316b",
+                  textDecoration: "none",
+                  fontWeight: "bold"
+                }}
+              >
+
+                <div style={{ fontSize: "45px" }}>
+                  {feature.emoji}
+                </div>
+
+                {feature.name}
+
+              </Link>
+
+            ))}
 
           </div>
 
         </section>
 
         {/* UPDATE 3.0 COMING SOON */}
-        <section className="release-card release-upcoming">
 
-          <span className="release-label upcoming-label">
+        <section
+          className="release-card release-upcoming"
+          style={{
+            background: "linear-gradient(135deg, #eee0ff, #dceaff)",
+            borderRadius: "25px",
+            padding: "30px",
+            margin: "25px auto",
+            width: "min(750px, 100%)",
+            boxSizing: "border-box",
+            textAlign: "center",
+            color: "#57309b"
+          }}
+        >
+
+          <span
+            style={{
+              display: "inline-block",
+              background: "#7938e8",
+              color: "white",
+              padding: "10px 20px",
+              borderRadius: "30px",
+              fontWeight: "bold"
+            }}
+          >
             🚀 COMING SOON
           </span>
 
           <h2>Update 3.0</h2>
 
-          <p className="release-description">
-            Get ready for our next exciting update!
+          <p>
+            Our next big update brings six exciting
+            new features!
           </p>
 
-          <div className="release-grid">
+          <div
+            style={{
+              display: "grid",
+              gridTemplateColumns:
+                "repeat(auto-fit, minmax(min(160px, 100%), 1fr))",
+              gap: "15px",
+              marginTop: "25px"
+            }}
+          >
 
-            <div className="release-feature">
-              <span>🎬</span>
-              <strong>Cooking Videos</strong>
-            </div>
+            {[
+              ["🎬", "Cooking Videos"],
+              ["🎮", "Cooking Quiz"],
+              ["📅", "Meal Planner"],
+              ["🛒", "Shopping List"],
+              ["⭐", "Recipe of the Day"],
+              ["🌙", "Dark Mode"]
+            ].map(([emoji, name]) => (
 
-            <div className="release-feature">
-              <span>🎮</span>
-              <strong>Cooking Quiz</strong>
-            </div>
+              <div
+                key={name}
+                style={{
+                  background: "white",
+                  borderRadius: "18px",
+                  padding: "20px"
+                }}
+              >
 
-            <div className="release-feature">
-              <span>📅</span>
-              <strong>Meal Planner</strong>
-            </div>
+                <div style={{ fontSize: "45px" }}>
+                  {emoji}
+                </div>
 
-            <div className="release-feature">
-              <span>🛒</span>
-              <strong>Shopping List</strong>
-            </div>
+                <strong>{name}</strong>
 
-            <div className="release-feature">
-              <span>⭐</span>
-              <strong>Recipe of the Day</strong>
-            </div>
+                <p
+                  style={{
+                    color: "#7938e8",
+                    fontSize: "13px"
+                  }}
+                >
+                  Coming Soon
+                </p>
 
-            <div className="release-feature">
-              <span>🌙</span>
-              <strong>Dark Mode</strong>
-            </div>
+              </div>
+
+            ))}
 
           </div>
 
-          <div className="release-date">
+          <div
+            style={{
+              background: "#7938e8",
+              color: "white",
+              borderRadius: "20px",
+              padding: "25px",
+              marginTop: "25px"
+            }}
+          >
 
-            <h3>📅 Coming Next Weekend!</h3>
+            <h2 style={{ color: "#ffe68a" }}>
+              📅 Coming This Weekend!
+            </h2>
 
-            <p>December 12–13, 2026</p>
+            <h3 style={{ color: "white" }}>
+              December 12–13, 2026
+            </h3>
 
-            <p>Stay tuned, chefs! 😊</p>
+            <p style={{ color: "white" }}>
+              Get ready for more cooking adventures!
+            </p>
 
           </div>
+
+        </section>
+
+        {/* CHRISTMAS UPDATE */}
+
+        <section
+          style={{
+            background: "linear-gradient(135deg, #d7f5e4, #fff0dc)",
+            borderRadius: "25px",
+            padding: "30px",
+            margin: "25px auto",
+            width: "min(750px, 100%)",
+            boxSizing: "border-box",
+            textAlign: "center",
+            color: "#166534"
+          }}
+        >
+
+          <div style={{ fontSize: "65px" }}>
+            🎄 🎁 🎅
+          </div>
+
+          <h2>Update 4.0 — Christmas Update</h2>
+
+          <p>Festive recipes, decorations and surprises!</p>
+
+          <strong>
+            Planned for December 19–20, 2026
+          </strong>
 
         </section>
 
       </main>
 
       {/* FOOTER */}
+
       <footer className="site-footer">
-
-        © 2026 Billy the Chef • Version 2.0
-        • Made for curious cooks!
-
+        © 2026 Billy the Chef • Version 2.1 •
+        Made for curious cooks!
       </footer>
 
     </div>

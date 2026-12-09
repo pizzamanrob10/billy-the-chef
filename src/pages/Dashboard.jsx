@@ -2,9 +2,79 @@
 import { Link } from "react-router-dom";
 import "../App.css";
 
+const features = [
+  {
+    emoji: "🎓",
+    title: "Cooking School",
+    description: "Learn new cooking skills step by step!",
+    path: "/cooking-school",
+    button: "🎓 Start Learning",
+    color: "#dcecff"
+  },
+  {
+    emoji: "🍕",
+    title: "Recipe Finder",
+    description: "Discover delicious recipes with Billy!",
+    path: "/recipes",
+    button: "🍕 Find Recipes",
+    color: "#fff0cd"
+  },
+  {
+    emoji: "🥕",
+    title: "Ingredient Finder",
+    description: "Find recipes using ingredients you have!",
+    path: "/ingredient-finder",
+    button: "🥕 Find Ingredients",
+    color: "#e4f8dc"
+  },
+  {
+    emoji: "⏱️",
+    title: "Cooking Timer",
+    description: "Keep track of your cooking time!",
+    path: "/cooking-timer",
+    button: "⏱️ Start Timer",
+    color: "#ffe5c5"
+  },
+  {
+    emoji: "❤️",
+    title: "Favorite Recipes",
+    description: "Save all your favorite recipes!",
+    path: "/favorites",
+    button: "❤️ My Favorites",
+    color: "#ffe0ed"
+  },
+  {
+    emoji: "🏆",
+    title: "Cooking Achievements",
+    description: "Earn badges and celebrate your progress!",
+    path: "/achievements",
+    button: "🏆 View Achievements",
+    color: "#fff1b8"
+  },
+  {
+    emoji: "🤖",
+    title: "Ask Billy 2.0",
+    description: "Ask cooking questions and find recipes!",
+    path: "/ask-billy",
+    button: "🤖 Chat with Billy",
+    color: "#dceaff"
+  },
+  {
+    emoji: "🎡",
+    title: "Recipe Wheel",
+    description: "Spin the wheel to discover a delicious recipe!",
+    path: "/recipe-wheel",
+    button: "🎡 Spin the Wheel",
+    color: "#eee0ff",
+    isNew: true
+  }
+];
+
 export default function Dashboard() {
   return (
     <div className="dashboard-page">
+
+      {/* HEADER */}
 
       <header className="dashboard-header">
 
@@ -17,6 +87,27 @@ export default function Dashboard() {
         </Link>
 
       </header>
+
+      {/* UPDATE BANNER */}
+
+      <div
+        style={{
+          background: "linear-gradient(135deg, #7938e8, #bc258d)",
+          color: "white",
+          padding: "20px",
+          textAlign: "center"
+        }}
+      >
+        <h2 style={{ color: "white", margin: "0 0 10px" }}>
+          🎉 UPDATE 2.1 IS HERE!
+        </h2>
+
+        <p style={{ color: "white", margin: 0 }}>
+          Try our brand-new Recipe Wheel!
+        </p>
+      </div>
+
+      {/* MAIN DASHBOARD */}
 
       <main className="dashboard-main">
 
@@ -31,136 +122,99 @@ export default function Dashboard() {
 
         </section>
 
+        {/* FEATURE CARDS */}
+
         <section className="dashboard-grid">
 
-          {/* Cooking School */}
-          <div className="dashboard-card school-card">
+          {features.map(feature => (
 
-            <div className="dashboard-emoji">🎓</div>
-
-            <h2>Cooking School</h2>
-
-            <p>Learn new cooking skills step by step!</p>
-
-            <Link
-              to="/cooking-school"
-              className="school-start-link"
+            <div
+              key={feature.path}
+              className="dashboard-card"
+              style={{
+                background: feature.color,
+                position: "relative"
+              }}
             >
-              🎓 Start Learning
-            </Link>
 
-          </div>
+              {feature.isNew && (
 
-          {/* Recipe Finder */}
-          <div className="dashboard-card recipes-card">
+                <span
+                  style={{
+                    background: "#7938e8",
+                    color: "white",
+                    padding: "7px 12px",
+                    borderRadius: "20px",
+                    fontSize: "12px",
+                    fontWeight: "bold",
+                    display: "inline-block",
+                    marginBottom: "10px"
+                  }}
+                >
+                  ✨ NEW IN 2.1
+                </span>
 
-            <div className="dashboard-emoji">🍕</div>
+              )}
 
-            <h2>Recipe Finder</h2>
+              <div className="dashboard-emoji">
+                {feature.emoji}
+              </div>
 
-            <p>Discover delicious recipes with Billy!</p>
+              <h2>{feature.title}</h2>
 
-            <Link
-              to="/recipes"
-              className="school-start-link"
-            >
-              🍕 Find Recipes
-            </Link>
+              <p>{feature.description}</p>
 
-          </div>
+              <Link
+                to={feature.path}
+                className="school-start-link"
+              >
+                {feature.button}
+              </Link>
 
-          {/* Ingredient Finder */}
-          <div
-            className="dashboard-card"
-            style={{ background: "#e4f8dc" }}
-          >
+            </div>
 
-            <div className="dashboard-emoji">🥕</div>
+          ))}
 
-            <h2>Ingredient Finder</h2>
+        </section>
 
-            <p>
-              Find recipes using ingredients
-              you already have at home!
-            </p>
+        {/* UPCOMING UPDATE */}
 
-            <Link
-              to="/ingredient-finder"
-              className="school-start-link"
-            >
-              🥕 Find Ingredients
-            </Link>
+        <section
+          style={{
+            background: "#eee0ff",
+            borderRadius: "25px",
+            padding: "30px",
+            marginTop: "35px",
+            textAlign: "center",
+            color: "#57309b"
+          }}
+        >
 
-          </div>
+          <h2>🚀 Update 3.0 Coming Soon!</h2>
 
-          {/* Cooking Timer */}
-          <div
-            className="dashboard-card"
-            style={{ background: "#ffe5c5" }}
-          >
+          <p>
+            Six exciting new features are coming
+            December 12–13, 2026!
+          </p>
 
-            <div className="dashboard-emoji">⏱️</div>
-
-            <h2>Cooking Timer</h2>
-
-            <p>
-              Set a timer and keep track
-              of your cooking time!
-            </p>
-
-            <Link
-              to="/cooking-timer"
-              className="school-start-link"
-            >
-              ⏱️ Start Timer
-            </Link>
-
-          </div>
-
-          {/* Achievements */}
-          <div className="dashboard-card achievements-card">
-
-            <div className="dashboard-emoji">🏆</div>
-
-            <h2>Cooking Achievements</h2>
-
-            <p>
-              Earn badges and celebrate your progress!
-            </p>
-
-            <Link
-              to="/achievements"
-              className="school-start-link"
-            >
-              🏆 View Achievements
-            </Link>
-
-          </div>
-
-          {/* Ask Billy */}
-          <div className="dashboard-card chat-card">
-
-            <div className="dashboard-emoji">🤖</div>
-
-            <h2>Ask Billy</h2>
-
-            <p>
-              Ask cooking questions and discover
-              helpful kitchen tips!
-            </p>
-
-            <Link
-              to="/ask-billy"
-              className="school-start-link"
-            >
-              🤖 Chat with Billy
-            </Link>
-
-          </div>
+          <p>Stay tuned, chefs!</p>
 
         </section>
 
       </main>
+
+      {/* FOOTER */}
+
+      <footer
+        style={{
+          background: "white",
+          padding: "20px",
+          textAlign: "center",
+          color: "#7138c7"
+        }}
+      >
+        © 2026 Billy the Chef • Version 2.1
+      </footer>
 
     </div>
   );
