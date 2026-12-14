@@ -1,0 +1,265 @@
+
+.quiz-page {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #dcecff, #d8f5f2);
+  color: #253e63;
+  font-family: Arial, sans-serif;
+}
+
+.quiz-header {
+  background: white;
+  padding: 20px 30px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.quiz-header a {
+  background: #e7f0ff;
+  color: #2463b5;
+  padding: 12px 20px;
+  border-radius: 14px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.quiz-header .quiz-brand {
+  background: transparent;
+  padding: 0;
+  font-size: 24px;
+}
+
+.quiz-main {
+  max-width: 800px;
+  margin: auto;
+  padding: 35px 20px;
+  text-align: center;
+}
+
+.quiz-main h1 {
+  font-size: clamp(30px, 5vw, 45px);
+  color: #2463b5;
+}
+
+.quiz-new {
+  display: inline-block;
+  background: #347ce0;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 30px;
+  font-weight: bold;
+}
+
+.quiz-stats {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 15px;
+  margin: 25px 0;
+}
+
+.quiz-stats div {
+  background: white;
+  border-radius: 20px;
+  padding: 20px 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  box-shadow: 0 5px 15px #00000010;
+}
+
+.quiz-stats span {
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.quiz-stats strong {
+  color: #347ce0;
+  font-size: 30px;
+}
+
+.quiz-card {
+  background: white;
+  border-radius: 28px;
+  padding: 30px;
+  box-shadow: 0 10px 25px #00000015;
+}
+
+.quiz-progress-label {
+  color: #2463b5;
+  font-weight: bold;
+  margin-bottom: 12px;
+}
+
+.quiz-progress {
+  background: #dceaff;
+  height: 12px;
+  border-radius: 30px;
+  overflow: hidden;
+}
+
+.quiz-progress-fill {
+  height: 100%;
+  background: #347ce0;
+  border-radius: 30px;
+  transition: width 0.3s ease;
+}
+
+.quiz-card h2 {
+  font-size: clamp(23px, 4vw, 30px);
+  margin: 30px 0;
+}
+
+.quiz-answers {
+  display: grid;
+  gap: 14px;
+}
+
+.quiz-answer {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  width: 100%;
+  background: #edf5ff;
+  color: #253e63;
+  border: 2px solid #c3dafa;
+  border-radius: 16px;
+  padding: 18px;
+  font-size: 17px;
+  font-weight: bold;
+  text-align: left;
+  cursor: pointer;
+}
+
+.quiz-answer span {
+  font-size: 20px;
+}
+
+.quiz-answer:not(:disabled):hover {
+  background: #d6e8ff;
+}
+
+.quiz-answer:disabled {
+  cursor: default;
+  opacity: 1;
+}
+
+.quiz-answer.correct {
+  background: #d5f5dc;
+  border-color: #28a745;
+  color: #217b36;
+}
+
+.quiz-answer.incorrect {
+  background: #ffe0e0;
+  border-color: #dc4545;
+  color: #a52c2c;
+}
+
+.quiz-feedback {
+  padding: 18px;
+  border-radius: 15px;
+  margin-top: 20px;
+  font-weight: bold;
+  line-height: 1.6;
+}
+
+.quiz-feedback.good {
+  background: #d5f5dc;
+  color: #217b36;
+}
+
+.quiz-feedback.try-again {
+  background: #fff1d8;
+  color: #a56816;
+}
+
+.quiz-next {
+  width: 100%;
+  background: #347ce0;
+  color: white;
+  padding: 17px;
+  border: none;
+  border-radius: 15px;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 25px;
+}
+
+.quiz-next:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.quiz-next:not(:disabled):hover {
+  background: #2463b5;
+}
+
+.quiz-trophy {
+  font-size: 85px;
+}
+
+.quiz-results h3 {
+  color: #347ce0;
+  font-size: 28px;
+}
+
+.quiz-final-score {
+  background: #e7f0ff;
+  padding: 25px;
+  border-radius: 20px;
+  font-size: 45px;
+  font-weight: bold;
+  color: #2463b5;
+}
+
+.quiz-back {
+  display: block;
+  background: #e7f0ff;
+  color: #2463b5;
+  padding: 16px;
+  border-radius: 14px;
+  text-decoration: none;
+  font-weight: bold;
+  margin-top: 15px;
+}
+
+.quiz-note {
+  line-height: 1.6;
+  margin-top: 30px;
+}
+
+@media (max-width: 600px) {
+  .quiz-main {
+    padding: 20px 12px;
+  }
+
+  .quiz-header {
+    padding: 15px;
+  }
+
+  .quiz-card {
+    padding: 20px 15px;
+  }
+
+  .quiz-stats {
+    gap: 8px;
+  }
+
+  .quiz-stats span {
+    font-size: 12px;
+  }
+
+  .quiz-answer {
+    font-size: 15px;
+    padding: 14px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .quiz-progress-fill {
+    transition: none;
+  }
+}

@@ -1,0 +1,362 @@
+
+/* LIGHT AND DARK MODE SWITCH */
+
+.billy-theme-toggle {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  z-index: 9999;
+  background: #1e293b;
+  color: white;
+  padding: 14px 20px;
+  border: 2px solid #475569;
+  border-radius: 30px;
+  font-size: 15px;
+  font-weight: bold;
+  box-shadow: 0 5px 20px #00000030;
+  cursor: pointer;
+}
+
+.billy-theme-toggle:hover {
+  background: #334155;
+}
+
+@media screen {
+
+  /* MAIN DARK THEME */
+
+  html[data-billy-theme="dark"] {
+    color-scheme: dark;
+    background: #111827;
+  }
+
+  html[data-billy-theme="dark"] body,
+  html[data-billy-theme="dark"] #root {
+    background: #111827 !important;
+    color: #f1f5f9 !important;
+  }
+
+  /* ALL WEBSITE PAGES */
+
+  html[data-billy-theme="dark"] :is(
+    .site-shell,
+    .signup-page,
+    .dashboard-page,
+    .rf-page,
+    .ingredient-page,
+    .timer-page,
+    .favorites-page,
+    .billy2-page,
+    .cv-page,
+    .quiz-page,
+    .mp-page,
+    .sl-page,
+    .daily-page,
+    [class$="-page"]
+  ) {
+    background: #111827 !important;
+    color: #f1f5f9 !important;
+  }
+
+  /* HEADERS AND FOOTERS */
+
+  html[data-billy-theme="dark"] :is(
+    header,
+    footer,
+    .site-header,
+    .site-footer,
+    .rf-topbar,
+    .rf-heading
+  ) {
+    background: #1e293b !important;
+    color: #f1f5f9 !important;
+    border-color: #475569 !important;
+  }
+
+  /* WEBSITE CARDS AND PANELS */
+
+  html[data-billy-theme="dark"] :is(
+    .dashboard-card,
+    .signup-card,
+    .signup-about,
+    .release-card,
+    .release-feature,
+    .release-date,
+    .rf-card,
+    .rf-filter-panel,
+    .rf-empty,
+    .ingredient-selector,
+    .ingredient-recipe-card,
+    .timer-card,
+    .favorites-card,
+    .favorites-empty,
+    .favorites-count,
+    .billy2-chat,
+    .cv-card,
+    .cv-filters,
+    .cv-empty,
+    .quiz-card,
+    .quiz-stats > div,
+    .mp-card,
+    .mp-summary,
+    .mp-stats > div,
+    .mp-selected,
+    .sl-card,
+    .daily-card,
+    .daily-countdown,
+    .daily-date,
+    [class$="-card"],
+    [class*="-card "]
+  ) {
+    background: #1e293b !important;
+    color: #f1f5f9 !important;
+    border-color: #475569 !important;
+    box-shadow: 0 5px 20px #00000030;
+  }
+
+  /* SMALLER PANELS */
+
+  html[data-billy-theme="dark"] :is(
+    .mp-meal,
+    .sl-item,
+    .daily-ingredients,
+    .daily-details span,
+    .daily-clock > div,
+    .ingredient-match,
+    .timer-safety,
+    .ingredient-safety,
+    .cv-safety,
+    .daily-safety,
+    .mp-note,
+    .sl-note,
+    .billy2-note,
+    .quiz-final-score,
+    .cv-category,
+    .daily-special,
+    .timer-finished
+  ) {
+    background: #273449 !important;
+    color: #e2e8f0 !important;
+    border-color: #475569 !important;
+  }
+
+  /* HEADINGS AND TEXT */
+
+  html[data-billy-theme="dark"] :is(
+    h1,
+    h2,
+    h3,
+    h4,
+    p,
+    label,
+    .logo-billy,
+    .logo-chef,
+    .rf-card-type,
+    .rf-card-details,
+    .billy2-sender,
+    .quiz-stats strong,
+    .mp-stats strong,
+    .daily-clock strong,
+    .daily-clock span,
+    .daily-special,
+    .sl-stats,
+    .sl-item small,
+    .cv-content small
+  ) {
+    color: #f1f5f9 !important;
+  }
+
+  /* LINKS */
+
+  html[data-billy-theme="dark"] a {
+    color: #bfdbfe !important;
+  }
+
+  html[data-billy-theme="dark"] a[class] {
+    background-color: #334155 !important;
+    color: #f1f5f9 !important;
+    border-color: #64748b !important;
+  }
+
+  /* BUTTONS */
+
+  html[data-billy-theme="dark"] button {
+    background: #334155 !important;
+    color: #f1f5f9 !important;
+    border-color: #64748b !important;
+  }
+
+  html[data-billy-theme="dark"] :is(
+    .school-start-link,
+    .signup-submit,
+    .rf-cook-button,
+    .ingredient-view,
+    .daily-cook,
+    .cv-recipe,
+    .quiz-next,
+    .mp-recipe-link,
+    .billy2-form button
+  ) {
+    background: #4338a0 !important;
+    color: white !important;
+  }
+
+  /* SELECTED BUTTONS */
+
+  html[data-billy-theme="dark"] :is(
+    button.active,
+    button.selected,
+    .favorite-toggle.saved
+  ) {
+    background: #5145b5 !important;
+    color: white !important;
+    border-color: #a5b4fc !important;
+  }
+
+  /* INPUTS AND DROPDOWN MENUS */
+
+  html[data-billy-theme="dark"] :is(
+    input,
+    select,
+    textarea
+  ) {
+    background: #0f172a !important;
+    color: #f1f5f9 !important;
+    border-color: #64748b !important;
+  }
+
+  html[data-billy-theme="dark"] input::placeholder {
+    color: #a8b4c7 !important;
+  }
+
+  /* ASK BILLY CHATBOT */
+
+  html[data-billy-theme="dark"] .billy2-messages {
+    background: #0f172a !important;
+  }
+
+  html[data-billy-theme="dark"] .billy2-chat-header {
+    background: #334155 !important;
+  }
+
+  html[data-billy-theme="dark"] .billy2-bubble {
+    background: #334155 !important;
+    color: white !important;
+    border-color: #475569 !important;
+  }
+
+  html[data-billy-theme="dark"]
+  .billy2-message.user .billy2-bubble {
+    background: #4338a0 !important;
+    color: white !important;
+  }
+
+  /* COOKING QUIZ */
+
+  html[data-billy-theme="dark"] :is(
+    .quiz-answer.correct,
+    .quiz-feedback.good,
+    .sl-message,
+    .sl-item.checked
+  ) {
+    background: #164e35 !important;
+    color: #bbf7d0 !important;
+    border-color: #4ade80 !important;
+  }
+
+  html[data-billy-theme="dark"] :is(
+    .quiz-answer.incorrect,
+    .quiz-feedback.try-again
+  ) {
+    background: #5f2020 !important;
+    color: #fecaca !important;
+    border-color: #f87171 !important;
+  }
+
+  /* COOKING TIMER */
+
+  html[data-billy-theme="dark"] .timer-circle
+  circle:first-child {
+    fill: #0f172a;
+    stroke: #475569;
+  }
+
+  html[data-billy-theme="dark"] :is(
+    .timer-display span,
+    .timer-display small
+  ) {
+    color: #f8fafc !important;
+  }
+
+  /* MEAL PLANNER TABLE */
+
+  html[data-billy-theme="dark"] :is(
+    .mp-table th,
+    .mp-table td
+  ) {
+    background: #273449 !important;
+    color: #f1f5f9 !important;
+    border-color: #475569 !important;
+  }
+
+  html[data-billy-theme="dark"] .mp-empty {
+    color: #b6c2d3 !important;
+  }
+
+  /* SHOPPING LIST */
+
+  html[data-billy-theme="dark"] .sl-item.checked
+  .sl-item-name {
+    color: #bbf7d0 !important;
+    text-decoration: line-through;
+  }
+
+  /* PROGRESS BARS */
+
+  html[data-billy-theme="dark"] :is(
+    .quiz-progress,
+    .sl-progress
+  ) {
+    background: #475569 !important;
+  }
+
+  /* DARK MODE SWITCH */
+
+  html[data-billy-theme="dark"] .billy-theme-toggle {
+    background: #fbbf24 !important;
+    color: #172033 !important;
+    border-color: #f59e0b !important;
+  }
+
+  /* PREVENT THE SWITCH COVERING PAGE CONTENT */
+
+  #root {
+    padding-bottom: 85px;
+  }
+}
+
+/* MOBILE SUPPORT */
+
+@media (max-width: 600px) {
+  .billy-theme-toggle {
+    bottom: 12px;
+    right: 12px;
+    padding: 12px 16px;
+    font-size: 13px;
+  }
+}
+
+/* HIDE THE THEME BUTTON WHEN PRINTING */
+
+@media print {
+  .billy-theme-toggle {
+    display: none !important;
+  }
+}
+
+/* KEYBOARD ACCESSIBILITY */
+
+.billy-theme-toggle:focus-visible {
+  outline: 3px solid #60a5fa;
+  outline-offset: 4px;
+}

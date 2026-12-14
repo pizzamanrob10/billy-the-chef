@@ -1,0 +1,306 @@
+
+.sl-page {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #fff4dc, #ffe5b8);
+  color: #63451f;
+  font-family: Arial, sans-serif;
+}
+
+.sl-header {
+  background: white;
+  padding: 20px 30px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.sl-header a {
+  background: #fff0d4;
+  color: #b87516;
+  padding: 12px 20px;
+  border-radius: 14px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.sl-header .sl-brand {
+  background: transparent;
+  padding: 0;
+  font-size: 24px;
+}
+
+.sl-main {
+  max-width: 900px;
+  margin: auto;
+  padding: 30px 20px;
+}
+
+.sl-welcome {
+  text-align: center;
+  padding: 25px 10px;
+}
+
+.sl-welcome h1 {
+  color: #b87516;
+  font-size: clamp(30px, 5vw, 45px);
+}
+
+.sl-new {
+  display: inline-block;
+  background: #e89924;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 30px;
+  font-weight: bold;
+}
+
+.sl-card {
+  background: white;
+  border-radius: 25px;
+  padding: 25px;
+  margin-bottom: 25px;
+  box-shadow: 0 8px 25px #00000012;
+}
+
+.sl-card h2 {
+  color: #b87516;
+  margin-top: 0;
+}
+
+.sl-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.sl-page button,
+.sl-link {
+  border: none;
+  border-radius: 13px;
+  padding: 14px 18px;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.sl-green {
+  background: #27964e;
+  color: white;
+}
+
+.sl-orange {
+  background: #e89924;
+  color: white;
+}
+
+.sl-red {
+  background: #d94b4b;
+  color: white;
+}
+
+.sl-link {
+  background: #e7f7e9;
+  color: #26784d;
+}
+
+.sl-add-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 20px 0;
+}
+
+.sl-add-row input,
+.sl-add-row select {
+  box-sizing: border-box;
+  flex: 1;
+  min-width: 180px;
+  padding: 14px;
+  border: 2px solid #f2cc8e;
+  border-radius: 13px;
+  background: white;
+  color: #63451f;
+  font-size: 16px;
+}
+
+.sl-add-row button {
+  background: #e89924;
+  color: white;
+}
+
+.sl-stats {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  color: #b87516;
+  font-weight: bold;
+  margin-bottom: 12px;
+}
+
+.sl-progress {
+  height: 12px;
+  background: #ffebc2;
+  border-radius: 30px;
+  overflow: hidden;
+}
+
+.sl-progress-fill {
+  height: 100%;
+  background: #27964e;
+  border-radius: 30px;
+  transition: width 0.3s ease;
+}
+
+.sl-items {
+  display: grid;
+  gap: 12px;
+}
+
+.sl-item {
+  background: #fff8ec;
+  border: 2px solid #f5dfb9;
+  border-radius: 15px;
+  padding: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.sl-item label {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex: 1;
+  min-width: 0;
+  cursor: pointer;
+  overflow-wrap: anywhere;
+}
+
+.sl-item input[type="checkbox"] {
+  width: 23px;
+  height: 23px;
+  accent-color: #27964e;
+  flex-shrink: 0;
+  cursor: pointer;
+}
+
+.sl-item-name {
+  font-size: 17px;
+  font-weight: bold;
+}
+
+.sl-item small {
+  display: block;
+  margin-top: 5px;
+  color: #98764b;
+}
+
+.sl-item.checked {
+  background: #eaf7e7;
+  border-color: #b9dfb2;
+}
+
+.sl-item.checked .sl-item-name {
+  text-decoration: line-through;
+  color: #64836b;
+}
+
+.sl-delete {
+  background: #ffe0e0;
+  color: #b93333;
+  padding: 10px !important;
+}
+
+.sl-empty {
+  padding: 30px 15px;
+  text-align: center;
+}
+
+.sl-empty span {
+  font-size: 65px;
+}
+
+.sl-message {
+  background: #eaf7e7;
+  color: #26784d;
+  padding: 15px;
+  border-radius: 12px;
+  font-weight: bold;
+}
+
+.sl-note {
+  background: #fff9e7;
+  border: 2px solid #efce8c;
+  border-radius: 20px;
+  padding: 22px;
+  text-align: center;
+  line-height: 1.6;
+}
+
+.sl-page button:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.sl-page button:not(:disabled):hover,
+.sl-link:hover {
+  filter: brightness(0.95);
+}
+
+@media (max-width: 600px) {
+  .sl-header {
+    padding: 15px;
+  }
+
+  .sl-main {
+    padding: 20px 12px;
+  }
+
+  .sl-card {
+    padding: 18px;
+  }
+
+  .sl-add-row {
+    flex-direction: column;
+  }
+
+  .sl-actions > * {
+    flex: 1;
+    text-align: center;
+  }
+}
+
+@media print {
+  .sl-header,
+  .sl-welcome,
+  .sl-card:nth-of-type(2),
+  .sl-card:nth-of-type(3),
+  .sl-add-row,
+  .sl-actions,
+  .sl-delete,
+  .sl-note,
+  .sl-message {
+    display: none !important;
+  }
+
+  .sl-page,
+  .sl-item {
+    background: white !important;
+  }
+
+  .sl-card {
+    box-shadow: none;
+    padding: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .sl-progress-fill {
+    transition: none;
+  }
+}

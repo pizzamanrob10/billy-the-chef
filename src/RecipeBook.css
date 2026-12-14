@@ -1,0 +1,273 @@
+
+.rb-page {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #eee0ff, #fff0cd);
+  color: #49316b;
+  font-family: Arial, sans-serif;
+}
+
+.rb-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  background: white;
+  padding: 20px;
+}
+
+.rb-header a {
+  color: #7938e8;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.rb-main {
+  max-width: 1100px;
+  margin: auto;
+  padding: 25px 15px;
+}
+
+.rb-welcome {
+  background: linear-gradient(135deg, #7938e8, #a855f7);
+  color: white;
+  border-radius: 25px;
+  padding: 35px 20px;
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.rb-welcome h1 {
+  color: white;
+  font-size: clamp(30px, 6vw, 45px);
+}
+
+.rb-big-emoji {
+  font-size: 65px;
+  margin-bottom: 15px;
+}
+
+.rb-new {
+  display: inline-block;
+  background: #ffe68a;
+  color: #57309b;
+  padding: 8px 16px;
+  border-radius: 30px;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.rb-count {
+  font-size: 23px;
+  font-weight: bold;
+  margin: 20px 0;
+}
+
+.rb-card {
+  background: white;
+  padding: 25px;
+  border-radius: 22px;
+  margin-bottom: 25px;
+  box-shadow: 0 8px 25px #00000012;
+  overflow-wrap: anywhere;
+}
+
+.rb-card h2 {
+  color: #7938e8;
+}
+
+.rb-card h3 {
+  margin-top: 25px;
+}
+
+.rb-card label {
+  display: block;
+  font-weight: bold;
+  margin-top: 15px;
+}
+
+.rb-card input,
+.rb-card select,
+.rb-card textarea {
+  display: block;
+  width: 100%;
+  box-sizing: border-box;
+  padding: 14px;
+  border: 2px solid #ddcaff;
+  border-radius: 12px;
+  font: inherit;
+  background: #faf7ff;
+  color: #49316b;
+  margin: 10px 0 18px;
+}
+
+.rb-card textarea {
+  resize: vertical;
+}
+
+.rb-button {
+  background: #7938e8;
+  color: white;
+  border: none;
+  border-radius: 13px;
+  padding: 14px 20px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.rb-button:hover {
+  filter: brightness(1.1);
+}
+
+.rb-button:focus-visible {
+  outline: 3px solid #e89924;
+  outline-offset: 3px;
+}
+
+.rb-welcome .rb-button {
+  background: #ffe68a;
+  color: #49316b;
+}
+
+.rb-secondary {
+  background: #e9ddff;
+  color: #57309b;
+}
+
+.rb-delete {
+  background: #dc2626;
+  color: white;
+}
+
+.rb-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.rb-grid {
+  display: grid;
+  grid-template-columns:
+    repeat(auto-fit, minmax(min(320px, 100%), 1fr));
+  gap: 20px;
+}
+
+.rb-category {
+  display: inline-block;
+  background: #eee0ff;
+  color: #57309b;
+  border-radius: 20px;
+  padding: 8px 15px;
+  font-weight: bold;
+}
+
+.rb-recipe li {
+  margin: 10px 0;
+  line-height: 1.6;
+}
+
+.rb-empty {
+  text-align: center;
+}
+
+.rb-message {
+  background: #d7f5e4;
+  color: #166534;
+  padding: 18px;
+  border-radius: 15px;
+  text-align: center;
+  font-weight: bold;
+}
+
+.rb-note {
+  background: #fff6d6;
+  text-align: center;
+}
+
+/* DARK MODE */
+
+@media screen {
+  html[data-billy-theme="dark"] .rb-page {
+    background: #111827 !important;
+    color: #f1f5f9 !important;
+  }
+
+  html[data-billy-theme="dark"] .rb-card,
+  html[data-billy-theme="dark"] .rb-header {
+    background: #1e293b !important;
+    color: #f1f5f9 !important;
+  }
+
+  html[data-billy-theme="dark"] .rb-card input,
+  html[data-billy-theme="dark"] .rb-card textarea,
+  html[data-billy-theme="dark"] .rb-card select {
+    background: #0f172a !important;
+    color: white !important;
+    border-color: #475569;
+  }
+
+  html[data-billy-theme="dark"] .rb-card h2 {
+    color: #d8b4fe !important;
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+  .rb-card {
+    padding: 18px;
+  }
+
+  .rb-actions .rb-button {
+    flex: 1;
+  }
+
+  .rb-welcome {
+    padding: 25px 15px;
+  }
+}
+
+/* PRINT RECIPE CARDS */
+
+@media print {
+  .rb-page {
+    background: white !important;
+    color: black !important;
+  }
+
+  .rb-header,
+  .rb-welcome,
+  .rb-editor,
+  .rb-filters,
+  .rb-note,
+  .rb-empty,
+  .rb-message,
+  .rb-actions,
+  .rb-page .site-footer,
+  .billy-theme-toggle {
+    display: none !important;
+  }
+
+  .rb-grid {
+    display: block;
+  }
+
+  .rb-card {
+    box-shadow: none;
+    border: none;
+    background: white !important;
+    color: black !important;
+  }
+
+  .rb-grid:has(.rb-print-selected)
+  .rb-recipe:not(.rb-print-selected) {
+    display: none !important;
+  }
+
+  .rb-recipe h2,
+  .rb-recipe h3 {
+    color: black !important;
+  }
+}
